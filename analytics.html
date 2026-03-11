@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zentrix FlowMind | Analytics</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <nav class="top-nav">
+      <a class="brand-link" href="./index.html">Zentrix FlowMind</a>
+      <div class="nav-links">
+        <a href="./overview.html">Overview</a>
+        <a href="./operations.html">Operations</a>
+        <a href="./emergency.html">Emergency</a>
+        <a href="./transit.html">Transit</a>
+        <a class="active" href="./analytics.html">Analytics</a>
+      </div>
+    </nav>
+
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Page 5</p>
+        <h1 class="page-title">Analytics</h1>
+      </div>
+      <div class="page-controls">
+        <select id="scenarioSelect">
+          <option value="peak">Peak Hour Rush</option>
+          <option value="rain">Rain Surge</option>
+          <option value="event">Stadium Event Overflow</option>
+          <option value="night">Night Recovery</option>
+        </select>
+        <select id="goalSelect">
+          <option value="balanced">Balanced Flow</option>
+          <option value="emergency">Emergency Priority</option>
+          <option value="sustainability">Low Emission Mode</option>
+          <option value="public">Public Transport Priority</option>
+        </select>
+        <button id="simulateButton" class="primary-btn small-btn">Apply</button>
+      </div>
+    </header>
+
+    <main class="dashboard-grid">
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">Impact</p>
+            <h2>Performance Metrics</h2>
+          </div>
+        </div>
+        <div class="impact-grid">
+          <article>
+            <span>Average wait time</span>
+            <strong id="waitMetric">6.8 min</strong>
+          </article>
+          <article>
+            <span>Fuel waste saved</span>
+            <strong id="fuelMetric">18%</strong>
+          </article>
+          <article>
+            <span>Safety score</span>
+            <strong id="safetyMetric">91/100</strong>
+          </article>
+          <article>
+            <span>Bus corridor priority</span>
+            <strong id="busMetric">Active</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">Forecast</p>
+            <h2>Congestion Prediction</h2>
+          </div>
+        </div>
+        <div class="mini-chart-wrap no-top-gap">
+          <div class="chart-labels">
+            <span>Next 15 mins</span>
+            <span id="modeBadge">Peak Hour Mode</span>
+          </div>
+          <div id="forecastChart" class="forecast-chart"></div>
+        </div>
+      </section>
+
+      <section class="panel span-2">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">AI Feed</p>
+            <h2>Analysis Notes</h2>
+          </div>
+        </div>
+        <div id="decisionFeed" class="decision-feed"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

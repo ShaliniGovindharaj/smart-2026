@@ -1,0 +1,79 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zentrix FlowMind | Operations</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <nav class="top-nav">
+      <a class="brand-link" href="./index.html">Zentrix FlowMind</a>
+      <div class="nav-links">
+        <a href="./overview.html">Overview</a>
+        <a class="active" href="./operations.html">Operations</a>
+        <a href="./emergency.html">Emergency</a>
+        <a href="./transit.html">Transit</a>
+        <a href="./analytics.html">Analytics</a>
+      </div>
+    </nav>
+
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Page 2</p>
+        <h1 class="page-title">Zone Operations</h1>
+      </div>
+      <div class="page-controls">
+        <select id="scenarioSelect">
+          <option value="peak">Peak Hour Rush</option>
+          <option value="rain">Rain Surge</option>
+          <option value="event">Stadium Event Overflow</option>
+          <option value="night">Night Recovery</option>
+        </select>
+        <select id="goalSelect">
+          <option value="balanced">Balanced Flow</option>
+          <option value="emergency">Emergency Priority</option>
+          <option value="sustainability">Low Emission Mode</option>
+          <option value="public">Public Transport Priority</option>
+        </select>
+        <button id="simulateButton" class="primary-btn small-btn">Apply</button>
+      </div>
+    </header>
+
+    <main class="dashboard-grid">
+      <section class="panel span-2">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">Control Room</p>
+            <h2>Zone Operations Board</h2>
+          </div>
+        </div>
+        <div id="zoneOpsTable" class="ops-table"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">Network Load</p>
+            <h2>KPIs</h2>
+          </div>
+        </div>
+        <div id="kpiStrip" class="kpi-strip"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">AI Feed</p>
+            <h2>Recommendations</h2>
+          </div>
+        </div>
+        <div id="decisionFeed" class="decision-feed"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

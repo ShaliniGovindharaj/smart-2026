@@ -1,0 +1,87 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zentrix FlowMind | Emergency</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <nav class="top-nav">
+      <a class="brand-link" href="./index.html">Zentrix FlowMind</a>
+      <div class="nav-links">
+        <a href="./overview.html">Overview</a>
+        <a href="./operations.html">Operations</a>
+        <a class="active" href="./emergency.html">Emergency</a>
+        <a href="./transit.html">Transit</a>
+        <a href="./analytics.html">Analytics</a>
+      </div>
+    </nav>
+
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Page 3</p>
+        <h1 class="page-title">Emergency Command</h1>
+      </div>
+      <div class="page-controls">
+        <button id="corridorButton" class="primary-btn small-btn">Trigger Ambulance</button>
+        <button id="autoLiveButton" class="ghost-btn small-btn">Pause Live</button>
+        <button id="stepButton" class="ghost-btn small-btn">Step Once</button>
+        <span id="liveClock" class="clock-pill">00:00:00</span>
+      </div>
+    </header>
+
+    <main class="dashboard-grid">
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">Live Status</p>
+            <h2>Emergency Metrics</h2>
+          </div>
+        </div>
+        <div class="hero-metrics">
+          <article>
+            <span class="metric-label">Response Gain</span>
+            <strong id="emergencyGain">35%</strong>
+          </article>
+          <article>
+            <span class="metric-label">Signals Coordinated</span>
+            <strong id="signalCount">16</strong>
+          </article>
+          <article>
+            <span class="metric-label">Mode</span>
+            <strong id="modeBadge">Peak Hour Mode</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">Stream</p>
+            <h2>Live Feed</h2>
+          </div>
+        </div>
+        <div class="live-badge">
+          <span class="pulse-dot small"></span>
+          <span id="liveStatusText">Auto live stream running</span>
+        </div>
+        <div id="miniZones" class="mini-zone-list top-gap"></div>
+      </section>
+
+      <section class="panel span-2">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">Command Center</p>
+            <h2>Emergency Board</h2>
+          </div>
+        </div>
+        <div id="emergencyBoard" class="board-stack"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

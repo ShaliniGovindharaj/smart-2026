@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zentrix FlowMind | Home</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <nav class="top-nav">
+      <a class="brand-link" href="./index.html">Zentrix FlowMind</a>
+      <div class="nav-links">
+        <a href="./overview.html">Overview</a>
+        <a href="./operations.html">Operations</a>
+        <a href="./emergency.html">Emergency</a>
+        <a href="./transit.html">Transit</a>
+        <a href="./analytics.html">Analytics</a>
+      </div>
+    </nav>
+
+    <header class="hero compact-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Multi-Page Smart Traffic System</p>
+        <h1>Zentrix FlowMind</h1>
+        <p class="hero-subtitle">
+          One traffic intelligence platform with separate dashboards for city overview, operations, emergency command,
+          public transport control, and analytics. Built for a stronger hackathon demo story.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-btn link-btn" href="./overview.html">Open Live Overview</a>
+          <a class="ghost-btn link-btn" href="./operations.html">Open Operations</a>
+        </div>
+      </div>
+      <aside class="hero-panel">
+        <div class="status-chip">
+          <span class="pulse-dot"></span>
+          Multi-dashboard mode
+        </div>
+        <div class="hero-metrics">
+          <article>
+            <span class="metric-label">Live Zones</span>
+            <strong>4</strong>
+          </article>
+          <article>
+            <span class="metric-label">Dashboard Pages</span>
+            <strong>5</strong>
+          </article>
+          <article>
+            <span class="metric-label">Realtime Simulation</span>
+            <strong>Active</strong>
+          </article>
+        </div>
+      </aside>
+    </header>
+
+    <main class="dashboard-grid two-col-home">
+      <section class="panel span-2">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">Navigation</p>
+            <h2>Dashboard Pages</h2>
+          </div>
+        </div>
+        <div class="page-card-grid">
+          <a class="page-card" href="./overview.html">
+            <strong>City Overview</strong>
+            <span>4 zones, moving cars, buses, ambulance, live congestion lanes.</span>
+          </a>
+          <a class="page-card" href="./operations.html">
+            <strong>Zone Operations</strong>
+            <span>Scenario control, signal timing, queue lengths, AI actions.</span>
+          </a>
+          <a class="page-card" href="./emergency.html">
+            <strong>Emergency Command</strong>
+            <span>Ambulance corridor, dispatch advice, incident confidence.</span>
+          </a>
+          <a class="page-card" href="./transit.html">
+            <strong>Transit Control</strong>
+            <span>Bus priority, corridor balancing, public transport view.</span>
+          </a>
+          <a class="page-card" href="./analytics.html">
+            <strong>Analytics</strong>
+            <span>Forecast chart, impact metrics, trend-based congestion story.</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">Live Summary</p>
+            <h2>Network Snapshot</h2>
+          </div>
+        </div>
+        <div id="homeSummary" class="board-stack"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">Zone Status</p>
+            <h2>Quick View</h2>
+          </div>
+        </div>
+        <div id="miniZones" class="mini-zone-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

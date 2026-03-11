@@ -1,0 +1,21 @@
+﻿{
+  "name": "smart-chennai",
+  "version": "1.0.0",
+  "description": "Interactive smart traffic dashboard for hackathon demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "traffic",
+    "dashboard",
+    "hackathon"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "pdf-parse": "^2.4.5"
+  }
+}

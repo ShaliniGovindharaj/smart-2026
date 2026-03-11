@@ -1,0 +1,114 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zentrix FlowMind | Overview</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <nav class="top-nav">
+      <a class="brand-link" href="./index.html">Zentrix FlowMind</a>
+      <div class="nav-links">
+        <a class="active" href="./overview.html">Overview</a>
+        <a href="./operations.html">Operations</a>
+        <a href="./emergency.html">Emergency</a>
+        <a href="./transit.html">Transit</a>
+        <a href="./analytics.html">Analytics</a>
+      </div>
+    </nav>
+
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Page 1</p>
+        <h1 class="page-title">City Overview</h1>
+      </div>
+      <div class="page-controls">
+        <select id="scenarioSelect">
+          <option value="peak">Peak Hour Rush</option>
+          <option value="rain">Rain Surge</option>
+          <option value="event">Stadium Event Overflow</option>
+          <option value="night">Night Recovery</option>
+        </select>
+        <select id="goalSelect">
+          <option value="balanced">Balanced Flow</option>
+          <option value="emergency">Emergency Priority</option>
+          <option value="sustainability">Low Emission Mode</option>
+          <option value="public">Public Transport Priority</option>
+        </select>
+        <button id="simulateButton" class="primary-btn small-btn">Apply</button>
+      </div>
+    </header>
+
+    <main class="dashboard-grid">
+      <section class="panel span-2">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">Realtime Grid</p>
+            <h2>4-Zone Traffic Overview</h2>
+          </div>
+          <div class="panel-tag" id="modeBadge">Peak Hour Mode</div>
+        </div>
+        <div class="live-topbar">
+          <div class="live-badge">
+            <span class="pulse-dot small"></span>
+            <span id="liveStatusText">Auto live stream running</span>
+          </div>
+          <div class="live-actions">
+            <button id="autoLiveButton" class="ghost-btn small-btn">Pause Live</button>
+            <button id="stepButton" class="ghost-btn small-btn">Step Once</button>
+            <button id="corridorButton" class="ghost-btn small-btn">Trigger Ambulance</button>
+            <span id="liveClock" class="clock-pill">00:00:00</span>
+          </div>
+        </div>
+        <div id="zoneGrid" class="city-grid"></div>
+        <div class="legend-row">
+          <span><i class="legend congestion-low"></i> Stable</span>
+          <span><i class="legend congestion-mid"></i> Busy</span>
+          <span><i class="legend congestion-high"></i> Critical</span>
+          <span><i class="legend congestion-emergency"></i> Emergency</span>
+          <span><i class="legend vehicle-car"></i> Car</span>
+          <span><i class="legend vehicle-bus"></i> Bus</span>
+          <span><i class="legend vehicle-ambulance"></i> Ambulance</span>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">Live Metrics</p>
+            <h2>Snapshot</h2>
+          </div>
+        </div>
+        <div class="hero-metrics">
+          <article>
+            <span class="metric-label">Projected Delay Cut</span>
+            <strong id="delayReduction">28%</strong>
+          </article>
+          <article>
+            <span class="metric-label">Emergency Response Gain</span>
+            <strong id="emergencyGain">35%</strong>
+          </article>
+          <article>
+            <span class="metric-label">Signals Coordinated</span>
+            <strong id="signalCount">16</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">Quick Feed</p>
+            <h2>AI Notes</h2>
+          </div>
+        </div>
+        <div id="decisionFeed" class="decision-feed"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
